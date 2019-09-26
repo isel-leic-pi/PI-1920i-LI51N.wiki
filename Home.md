@@ -1,4 +1,4 @@
-# Wiki da turma LEIC51N de PI, 1º Semestre de 2019/2020
+# Wiki da turma LI51N de PI, 1º Semestre de 2019/2020
 
 ## Páginas da Unidade Curricular
 
