@@ -9,7 +9,7 @@ Todas as notícias da turma LEIC51N de PI são publicadas nesta página.
 
 <small>_17/09/2019_</small>
 
-Para formação dos grupos devem preencher num grupo disponível desta [*worksheet*]():
+Para formação dos grupos devem preencher num grupo disponível desta [*worksheet*](https://docs.google.com/spreadsheets/d/1rWQKjsIH9rtIn2BpyrRNdhzEFsu3PsEHBjqICtPH92s/edit?usp=sharing):
 
 1. O número de aluno do ISEL de cada um dos elementos do grupo - coluna `Número aluno`
 2. O utilizador no Github de cada elemento do grupo - coluna `User Github`
