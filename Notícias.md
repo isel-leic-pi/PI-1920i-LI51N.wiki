@@ -1,7 +1,7 @@
 
 Todas as notícias da turma LEIC51N de PI são publicadas nesta página.
 
-- [N1 - Formação dos grupos e criação dos repositórios no Github](#n1---forma%c3%a7%c3%a3o-dos-grupos-e-cria%c3%a7%c3%a3o-dos-reposit%c3%b3rios-no-github)
+- [N1 - Formação dos grupos e criação dos repositórios no Github](https://docs.google.com/spreadsheets/d/1rWQKjsIH9rtIn2BpyrRNdhzEFsu3PsEHBjqICtPH92s/edit?usp=sharing)
 
 ---
 
